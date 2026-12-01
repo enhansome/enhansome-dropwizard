@@ -26,7 +26,7 @@ Please take a quick look at the [contribution guidelines](CONTRIBUTING.md) first
 * [dropwizard-swagger](https://github.com/smoketurner/dropwizard-swagger) ⚠️ Archived - Serves Swagger UI static content and loads Swagger endpoints.
 * [breakerbox](https://github.com/yammer/breakerbox) ⚠️ Archived - Frontend for Tenacity + Archaius
 * [dropwizard-graphql](https://github.com/smoketurner/dropwizard-graphql) ⚠️ Archived - A GraphQL bundle for Dropwizard
-* [dropwizard-protobuf](https://github.com/dropwizard/dropwizard-protobuf) ⭐ 55 | 🐛 1 | 🌐 Java | 📅 2026-11-09 - Support for reading and writing Google Protocol Buffer objects within Dropwizard
+* [dropwizard-protobuf](https://github.com/dropwizard/dropwizard-protobuf) ⭐ 55 | 🐛 1 | 🌐 Java | 📅 2026-11-30 - Support for reading and writing Google Protocol Buffer objects within Dropwizard
 * [dropwizard-consul](https://github.com/smoketurner/dropwizard-consul) ⚠️ Archived - A Consul bundle for Dropwizard
 * [dropwizard-template-config](https://github.com/tkrille/dropwizard-template-config) ⚠️ Archived - enables you to write your config.yaml as a Freemarker template.
 * [dropwizard-zipkin](https://github.com/smoketurner/dropwizard-zipkin) ⚠️ Archived - A Zipkin bundle for Dropwizard
@@ -63,7 +63,7 @@ Please take a quick look at the [contribution guidelines](CONTRIBUTING.md) first
 * [dropwizard-cassandra](https://github.com/composable-systems/dropwizard-cassandra) ⚠️ Archived - Dropwizard support for Cassandra
 * [dropwizard-elasticsearch](https://github.com/dropwizard/dropwizard-elasticsearch) ⚠️ Archived - A set of classes for using Elasticsearch in a Dropwizard service
 * [dropwizard-service-discovery](https://github.com/santanusinha/dropwizard-service-discovery) ⚠️ Archived - Zookeeper service discovery bundle and client for dropwizard.
-* [dropwizard-orient-server](https://github.com/xvik/dropwizard-orient-server) ⭐ 21 | 🐛 1 | 🌐 Java | 📅 2026-11-16 - Embedded OrientDB server for dropwizard
+* [dropwizard-orient-server](https://github.com/xvik/dropwizard-orient-server) ⭐ 21 | 🐛 2 | 🌐 Java | 📅 2026-11-30 - Embedded OrientDB server for dropwizard
 * [dropwizard-mongo](https://github.com/eeb/dropwizard-mongo) ⭐ 20 | 🐛 0 | 🌐 Java | 📅 2015-05-17 - Factories and health checks for connecting to mongoDB.
 * [dropwizard-etcd](https://github.com/meltmedia/dropwizard-etcd) ⭐ 3 | 🐛 1 | 🌐 Java | 📅 2017-05-12 - A Dropwizard Bundle for Etcd
 * [dropwizard-riak](https://github.com/smoketurner/dropwizard-riak) ⚠️ Archived - Dropwizard support for Riak
@@ -89,7 +89,7 @@ Please take a quick look at the [contribution guidelines](CONTRIBUTING.md) first
 ### Guice
 
 * [dropwizard-guice](https://github.com/HubSpot/dropwizard-guice) ⭐ 266 | 🐛 20 | 🌐 Java | 📅 2020-02-05 - Adds support for Guice.
-* [dropwizard-guicey](https://github.com/xvik/dropwizard-guicey) ⭐ 242 | 🐛 6 | 🌐 Java | 📅 2026-11-17 - Dropwizard guice integration
+* [dropwizard-guicey](https://github.com/xvik/dropwizard-guicey) ⭐ 242 | 🐛 7 | 🌐 Java | 📅 2026-11-30 - Dropwizard guice integration
 * [dropwizard-guicier](https://github.com/HubSpot/dropwizard-guicier) ⭐ 45 | 🐛 16 | 🌐 Java | 📅 2025-11-14 - A Dropwizard bundle to handle Guice integration.
 
 ### Deployment
@@ -136,7 +136,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ## Awesome!
 
-Check out more [awesome projects](https://github.com/sindresorhus/awesome) ⭐ 544,939 | 🐛 103 | 📅 2026-09-02.
+Check out more [awesome projects](https://github.com/sindresorhus/awesome) ⭐ 545,587 | 🐛 102 | 📅 2026-09-02.
 
 ## License
 
@@ -146,4 +146,4 @@ To the extent possible under law, [Steve Agalloco](https://beforeitwasround.com)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
